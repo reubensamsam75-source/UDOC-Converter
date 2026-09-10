@@ -1,0 +1,6 @@
+{
+  "name": "UDOC Converter",
+  "description": "A comprehensive document and file studio supporting multi-format office editors, file conversions, batch processing, image tools, and AI-powered parsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
